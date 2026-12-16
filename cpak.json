@@ -4,7 +4,7 @@
   "name": "Flycast",
   "description": "Emulate Sega Dreamcast, Naomi and Atomiswave systems.",
   "version": "2.6",
-  "image": "ghcr.io/containerpak/flycast@sha256:6e34ccdd100cb174cc45f85219116b5b2790f670b9933b16d008553e6f8846e2",
+  "image": "ghcr.io/containerpak/flycast@sha256:75b314ca6ea49380e2f026c7aa5d7fecc6e7d4b21025edb3037b6f5fa82e8443",
   "binaries": [
     "/usr/bin/flycast"
   ],
